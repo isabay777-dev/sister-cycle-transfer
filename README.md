@@ -1,5 +1,7 @@
 # Sister-cycle transfer
 
+[Download 1.0.1](https://github.com/isabay777-dev/sister-cycle-transfer/releases/tag/v1.0.1) · [Zenodo DOI 10.5281/zenodo.25130476](https://doi.org/10.5281/zenodo.25130476) · [User guide](USER_GUIDE.md)
+
 Can imputation make two sister cells look more alike than they are? This Python benchmark measures how training on correlated cell cycles changes the rank correlation estimated from short lineage recordings.
 
 On the same 2,000 simulated movies with independent sister durations, the joint histogram averaged **−0.004** after training on independent sisters and **+0.299** after training on dependent sisters. The conditional 95% intervals excluded zero in 149 and 1,986 movies, respectively. Already visible pairs averaged +0.081. The selection of completed pairs therefore contributes a separate source of bias.
@@ -51,6 +53,8 @@ This analysis was developed with substantial OpenAI Codex assistance in source a
 
 ## Citation and reuse
 
-**[Issabay Yesmagambetov](https://orcid.org/0009-0000-4277-9524)** (2026). *Sister-cycle transfer*, version 1.0.1. [Citation metadata](CITATION.cff) · [MIT licence](LICENSE) · [Source rights](docs/RIGHTS.md) · [Validation](docs/VALIDATION.md)
+**[Issabay Yesmagambetov](https://orcid.org/0009-0000-4277-9524)** (2026). *Sister-cycle transfer*, version 1.0.1. Zenodo. [https://doi.org/10.5281/zenodo.25130476](https://doi.org/10.5281/zenodo.25130476)
+
+[Citation metadata](CITATION.cff) · [MIT licence](LICENSE) · [Source rights](docs/RIGHTS.md) · [Validation](docs/VALIDATION.md)
 
 This is a software release. The associated research manuscript is under author review.
