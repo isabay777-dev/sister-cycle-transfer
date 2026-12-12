@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: software
+title: "Sister-cycle transfer"
+message: "Cite the archived version used in the analysis."
+authors:
+  - family-names: "Yesmagambetov"
+    given-names: "Issabay"
+    orcid: "https://orcid.org/0009-0000-4277-9524"
+    affiliation: "Toraighyrov University, Pavlodar, Kazakhstan"
+abstract: "An offline comparison of sister cell-cycle completion under limited observation and changes in training dependence. Includes synthetic controls, aggregate transfer results and local reproduction code."
+keywords:
+  - right censoring
+  - lineage tracking
+  - simulation
+  - distribution shift
+version: "1.0.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/isabay777-dev/sister-cycle-transfer"

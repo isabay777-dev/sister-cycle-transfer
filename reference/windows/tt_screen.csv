@@ -1,0 +1,13 @@
+panel,series,variant,H,unit,seed,cluster,groups,groups_verified,birth_rows,all_trees,qualified,stage_pairing,candidates,verified,roots,visible
+tt,TT_Control,main,48,h,407059,tree,108,64,593,181,True,,191,100,64,39
+tt,TT_Control,movie,48,h,407059,movie,6,6,593,181,True,,191,100,64,39
+tt,TT_High,main,48,h,408059,tree,484,22,781,674,False,,532,22,22,22
+tt,TT_High,movie,48,h,408059,movie,46,16,781,674,False,,532,22,22,22
+tt,TT_Low,main,48,h,409059,tree,504,83,931,627,True,,684,83,83,81
+tt,TT_Low,movie,48,h,409059,movie,36,27,931,627,True,,684,83,83,81
+tt,TT_Medium,main,48,h,410059,tree,460,32,746,581,True,,531,32,32,32
+tt,TT_Medium,movie,48,h,410059,movie,35,18,746,581,True,,531,32,32,32
+tt,TT_UnknownA,main,48,h,411059,tree,1473,451,3300,2034,True,,2287,451,451,433
+tt,TT_UnknownA,movie,48,h,411059,movie,81,77,3300,2034,True,,2287,451,451,433
+tt,TT_UnknownB,main,48,h,412059,tree,1952,1116,9823,2987,True,,3870,1982,1116,946
+tt,TT_UnknownB,movie,48,h,412059,movie,71,71,9823,2987,True,,3870,1982,1116,946

@@ -1,0 +1,3 @@
+# Post-result interval precision diagnostic
+
+After seeing the first 200 conditional interval results and the 2,000 point estimates, repeat both independent-test arms (iid and transfer) and the dependent positive control for 2,000 intervals per arm. Run 199 replicates on all movies, retaining the primary 200 as a separate analysis. This only adds resampling to already used movies. Compare every estimate to the saved run, and all of the first 200 intervals. Keep all 19 arms and report valid denominators and Monte Carlo precision. No threshold, draw, model, test seed or endpoint change. Coverage of a population value concerns fixed training, simulated test variability and the chosen conditional procedure only.

@@ -1,0 +1,4 @@
+file	url	start	end	bytes	sha256
+mdck.tail	https://ndownloader.figshare.com/files/27926946	511553210	512553209	1000000	d39213e3826089d52a45894fb627a293a97c1bd1c9f53bb27a6df8c97622cd0a
+lfct_mcftail	https://zenodo.org/api/records/20186357/files/MCF10A.zip/content	16305428368	16309888367	4460000	fec0004bb9887d319500d0026bd105bf86cb31808a5be6b503f36012c053d5a4
+ranges/MDA-MB-231.central	https://zenodo.org/api/records/20186357/files/MDA-MB-231.zip/content	17565969246	17572469245	6500000	6ef86b6b5dcbc1579a8eabefa6f7d90d9ff2c834d41d490878729bf4620f831d

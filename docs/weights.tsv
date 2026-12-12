@@ -1,0 +1,6 @@
+tag	location	bytes	sha256
+LFM	Liquid AI/LFM2.5 1.2B/LFM2.5-1.2B-Instruct-Q4_K_M.gguf	730895168	b1b3de114215d9507409a662a501a631095a479a419584e8a2ded6304b19b4f5
+Qwen	Alibaba Qwen/Qwen3.5 4B/Qwen3.5-4B-Q4_K_M.gguf	2740937888	00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4
+DeepSeek	DeepSeek/DeepSeek R1 Distill Qwen 7B/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf	4683073248	78272d8d32084548bd450394a560eb2d70de8232ab96a725769b1f9171235c1c
+Ministral	Mistral/Ministral 3 8B/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf	5198386720	5dbc3647eb563b9f8d3c70ec3d906cce84b86bb35c5e0b8a36e7df3937ab7174
+Gemma	Google Gemma/Gemma 4 12B/gemma-4-12b-it-Q4_K_M.gguf	7121861440	0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42

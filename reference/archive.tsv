@@ -1,0 +1,11 @@
+source	path	series	roots	births	both	one	neither
+eLife	../audit/records.csv	7	171	4678	1967	574	2137
+AU565	../alternative/au565.csv	3	326	1246	407	106	733
+CpG	../external/pairs.csv	2	196	1407	542	127	738
+AU565 treatments	plates/pairs.csv	32	1728	3311	637	309	2365
+MDCK tracker	bulk/pairs.csv	13	7012	28440	5566	10296	12578
+MDCK filtered subset	bulk/strict.csv	13	2252	4532	580	1120	2832
+AB embryo	other/pairs.csv	4	1352	205351	99039	4569	101743
+lfct_MCF10A_hours	bulk/lfct_MCF10A_hours.csv	1	238	551	97	119	335
+lfct_MDA-MB-231_hours	bulk/lfct_MDA-MB-231_hours.csv	1	75	102	3	21	78
+tt_u2os_hours	bulk/tt_u2os_hours.csv	6	7084	16174	3649	1792	10733

@@ -1,0 +1,8 @@
+source	series	rows	distinct_lineage_ids_within_sheet	both_lengths_numeric_positive	other_rows
+elife-51002-fig1-data2-v2.xlsx	rep1	923	16	411	512
+elife-51002-fig1-data2-v2.xlsx	rep2	808	17	346	462
+elife-51002-fig1-data2-v2.xlsx	rep3	871	35	361	510
+elife-51002-fig4-data1-v2.xlsx	-myc1	492	40	175	317
+elife-51002-fig4-data1-v2.xlsx	-myc2	600	28	239	361
+elife-51002-fig4-data1-v2.xlsx	rap1	482	19	217	265
+elife-51002-fig4-data1-v2.xlsx	rap2	502	16	218	284

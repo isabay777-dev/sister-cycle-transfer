@@ -1,0 +1,5 @@
+panel,series,variant,H,unit,seed,cluster,groups,groups_verified,birth_rows,all_trees,qualified,stage_pairing,candidates,verified,roots,visible
+lfct,LFCT_MCF10A_20,main,48,h,397059,tree,28,18,551,238,True,,54,36,18,17
+lfct,LFCT_MCF10A_20,movie,48,h,397059,movie,7,7,551,238,True,,54,36,18,17
+lfct,LFCT_MDAMB231_20,main,48,h,398059,tree,14,1,102,75,False,,17,1,1,1
+lfct,LFCT_MDAMB231_20,movie,48,h,398059,movie,3,1,102,75,False,,17,1,1,1

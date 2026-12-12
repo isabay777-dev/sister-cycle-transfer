@@ -1,0 +1,130 @@
+1 Estimated correlation and exclusion of zero in simulated movies
+Estimator	Null, matched	Null, transfer	Zero excluded	Positive control
+Visible pairs	0.081	0.081	9.40%	0.642
+Independent draws	−0.005	−0.005	7.45%	0.293
+Joint histogram	−0.004	0.299	99.30%	0.575
+Exposure weights	−0.009	−0.009	7.10%	0.610
+Gaussian copula	−0.008	0.348	99.80%	0.614
+Neural density	−0.007	0.326	99.70%	0.601
+
+S1 Estimates on independent and positively associated test movies
+Estimator	Matched	Transfer	Mean |ρ̂|	Error	Positive
+Visible pairs	0.081	0.081	0.136	0.126	0.642
+Generation rule	−0.022	−0.022	0.162	0.149	0.594
+Conditional mean	0.099	0.100	0.119	0.118	0.571
+Independent draws	−0.005	−0.005	0.049	0.057	0.293
+Maternal regression	−0.002	−0.002	0.050	0.057	0.300
+Joint histogram	−0.004	0.299	0.299	0.305	0.575
+Shared classes	0.004	0.317	0.317	0.324	0.589
+Exposure weights	−0.009	−0.009	0.129	0.113	0.610
+Gaussian copula	−0.008	0.348	0.348	0.354	0.614
+Nearest donors	0.008	0.335	0.335	0.342	0.607
+Extra Trees	0.005	0.327	0.327	0.333	0.601
+Neural density	−0.007	0.326	0.326	0.332	0.601
+Censored joint fit	−0.003	0.318	0.318	0.325	0.594
+LFM 2.5	−0.017	−0.017	0.051	0.057	0.280
+Qwen 3.5	0.002	0.051	0.065	0.074	0.347
+DeepSeek R1 distill	0.022	0.010	0.051	0.059	0.308
+Ministral 3	−0.008	0.094	0.098	0.106	0.390
+Gemma 4	−0.019	0.064	0.073	0.083	0.354
+Coarse counts	−0.007	0.291	0.291	0.298	0.563
+
+S2 Missed population values and mean interval widths
+Estimator	Null n₁	Null n₂	Null width	Positive n₂	Pos. width
+Visible pairs	21	188	0.577	139	0.359
+Generation rule	16	139	0.758	131	0.541
+Conditional mean	44	383	0.400	265	0.326
+Independent draws	14	149	0.233	2,000	0.205
+Maternal regression	14	134	0.237	2,000	0.207
+Joint histogram	198	1,986	0.230	744	0.162
+Shared classes	199	1,993	0.230	505	0.159
+Exposure weights	17	142	0.608	139	0.405
+Gaussian copula	199	1,996	0.226	216	0.155
+Nearest donors	199	1,994	0.231	285	0.161
+Extra Trees	199	1,994	0.232	346	0.162
+Neural density	199	1,994	0.231	365	0.159
+Censored joint fit	199	1,993	0.230	456	0.158
+LFM 2.5	16	170	0.232	2,000	0.206
+Qwen 3.5	34	293	0.233	2,000	0.198
+DeepSeek R1 distill	16	152	0.234	2,000	0.205
+Ministral 3	81	665	0.234	2,000	0.193
+Gemma 4	51	385	0.230	2,000	0.192
+Coarse counts	199	1,987	0.228	986	0.162
+
+S3 Training-pair contrast by cutoff in independent movies
+Cut (h)	Both hidden	Original	Re-paired	Change	Range by fit
+32	61.6%	0.345	−0.007	0.352	0.334 to 0.361
+48	52.9%	0.308	0.003	0.306	0.284 to 0.316
+64	47.5%	0.279	0.001	0.278	0.259 to 0.287
+80	32.6%	0.194	0.002	0.193	0.176 to 0.202
+
+S4 Contributions to pooled population correlation on the independent test law
+Rule and training	Between ages	Within ages	Total
+Visible pairs	0.095216	0.000000	0.095216
+Joint, independent	0.000035	−0.000032	0.000003
+Joint, dependent	0.000258	0.303267	0.303525
+Independent draws, dependent	0.000037	0.000000	0.000037
+
+S5 Records at 48 hours for the nine series in Fig. 3
+Series	Candidates	Visible	Verified	Founders	Later ρ
+AU565 00601	115	8	58	42	0.120
+AU565 00701	105	10	48	32	0.302
+AU565 00801	141	8	58	41	0.536
+MCF10A	54	17	36	18	0.280
+Control	191	39	100	64	0.534
+Low	684	81	83	83	0.364
+Medium	531	32	32	32	0.191
+Unknown A	2,287	433	451	451	0.476
+Unknown B	3,870	946	1,982	1,116	0.585
+
+S6 Mean absolute error against later observations by study panel
+Estimator	Development	Shift	AU565	CpG	MCF10A
+Visible pairs	0.070	0.088	0.139	0.031	0.273
+Generation rule	—	—	—	—	—
+Conditional mean	0.048	0.186	0.659	0.033	0.380
+Independent draws	0.205	0.119	0.464	0.224	0.090
+Maternal regression	0.206	0.162	0.480	0.194	0.080
+Joint histogram	0.034	0.122	0.542	0.100	0.165
+Shared classes	0.045	0.114	0.527	0.125	0.119
+Exposure weights	0.080	0.112	0.207	0.028	0.373
+Gaussian copula	0.041	0.123	0.554	0.058	0.192
+Nearest donors	0.052	0.083	0.523	0.089	0.176
+Extra Trees	0.040	0.087	0.496	0.077	0.179
+Neural density	0.043	0.074	0.489	0.104	0.158
+Censored joint fit	0.039	0.104	0.508	0.141	0.149
+LFM 2.5	0.224	0.134	0.455	0.225	0.105
+Qwen 3.5	0.204	0.116	0.465	0.215	0.084
+DeepSeek R1 distill	0.215	0.128	0.458	0.228	0.109
+Ministral 3	0.161	0.107	0.478	0.192	0.034
+Gemma 4	0.204	0.122	0.463	0.217	0.081
+Coarse counts	0.063	0.123	0.532	0.158	0.081
+
+S7 Absolute error in U-2 OS series with adequate later support
+Estimator	Control	Low	Medium	Unknown A	Unknown B
+Visible pairs	0.048	0.009	0.000	0.023	0.016
+Generation rule	—	—	—	—	—
+Conditional mean	0.424	0.588	0.756	0.455	0.366
+Independent draws	0.195	0.462	0.623	0.311	0.121
+Maternal regression	0.141	0.482	0.692	0.307	0.068
+Joint histogram	0.290	0.485	0.617	0.333	0.241
+Shared classes	0.282	0.474	0.608	0.332	0.223
+Exposure weights	0.067	0.132	0.343	0.086	0.009
+Gaussian copula	0.311	0.498	0.631	0.356	0.245
+Nearest donors	0.228	0.464	0.605	0.289	0.179
+Extra Trees	0.214	0.410	0.499	0.254	0.180
+Neural density	0.145	0.414	0.554	0.255	0.161
+Censored joint fit	0.266	0.453	0.569	0.320	0.217
+LFM 2.5	0.182	0.459	0.633	0.304	0.103
+Qwen 3.5	0.194	0.463	0.630	0.309	0.117
+DeepSeek R1 distill	0.185	0.455	0.624	0.294	0.105
+Ministral 3	0.206	0.472	0.642	0.321	0.134
+Gemma 4	0.189	0.459	0.631	0.303	0.110
+Coarse counts	0.282	0.492	0.633	0.349	0.231
+
+S8 Sensitivity to the assignment of letter labels
+Local checkpoint	Parameters	Distance	Null mean	Positive
+LFM2.5 Instruct	1.2B	0.241	−0.017	0.280
+Qwen3.5	4B	0.989	0.051	0.347
+DeepSeek-R1-Distill-Qwen	7B	0.962	0.010	0.308
+Ministral 3 Instruct 2512	8B	0.514	0.094	0.390
+Gemma 4 IT	12B	0.862	0.064	0.354
