@@ -51,6 +51,6 @@ This analysis was developed with substantial OpenAI Codex assistance in source a
 
 ## Citation and reuse
 
-**[Issabay Yesmagambetov](https://orcid.org/0009-0000-4277-9524)** (2026). *Sister-cycle transfer*, version 1.0.0. [Citation metadata](CITATION.cff) · [Software licence](LICENSE) · [Source rights](docs/RIGHTS.md) · [Validation](docs/VALIDATION.md)
+**[Issabay Yesmagambetov](https://orcid.org/0009-0000-4277-9524)** (2026). *Sister-cycle transfer*, version 1.0.1. [Citation metadata](CITATION.cff) · [MIT licence](LICENSE) · [Source rights](docs/RIGHTS.md) · [Validation](docs/VALIDATION.md)
 
 This is a software release. The associated research manuscript is under author review.

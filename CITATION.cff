@@ -7,12 +7,13 @@ authors:
     given-names: "Issabay"
     orcid: "https://orcid.org/0009-0000-4277-9524"
     affiliation: "Toraighyrov University, Pavlodar, Kazakhstan"
-abstract: "An offline comparison of sister cell-cycle completion under limited observation and changes in training dependence. Includes synthetic controls, aggregate transfer results and local reproduction code."
+abstract: "This Python benchmark tests how imputation changes the estimated correlation of sister-cell cycle durations in short lineage recordings. It compares 19 procedures on simulated data and includes aggregate checks against later cell divisions. The main simulation and display scripts run offline. Reanalysis of individual lineages requires the original data, which are excluded from the archive."
 keywords:
   - right censoring
   - lineage tracking
   - simulation
   - distribution shift
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-12"
 repository-code: "https://github.com/isabay777-dev/sister-cycle-transfer"
+license: MIT
